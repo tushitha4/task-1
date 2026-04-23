@@ -34,8 +34,8 @@ async def create_interaction():
     return {"message": "Interaction created"}
 
 # Vercel serverless function handler
-def handler(request):
-    return app(request)
+from mangum import Mangum
+handler = Mangum(app)
 
 if __name__ == "__main__":
     uvicorn.run(app, host="0.0.0.0", port=8000)

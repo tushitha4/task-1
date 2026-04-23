@@ -9,7 +9,7 @@ const Dashboard = () => {
   const dispatch = useDispatch();
   const navigate = useNavigate();
   const { interactions, loading: interactionsLoading } = useSelector((state) => state.interactions);
-  const { hcps, loading: hcpLoading } = useSelector((state) => state.hcp);
+  const { hcps } = useSelector((state) => state.hcp);
   const { loading: agentLoading, results } = useSelector((state) => state.agent);
 
   useEffect(() => {
